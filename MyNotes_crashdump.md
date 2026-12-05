@@ -37,3 +37,18 @@ If it doesn't load:
 06 coreclr!EEPolicy::HandleFatalError
 07 coreclr!ProcessCLRException
   Read it bottom-up: the runtime was processing an exception (ProcessCLRException), decided it was fatal (HandleFatalError), and is waiting while createdump writes the dump you're now looking at. That's your crashing thread. You only saw the top 8 frames. What caused the exception is further down.
+
+
+
+
+
+# Spotted code
+
+```cpp
+double ChainFilter::apply(double x) {
+    for (auto& stage : stages_) {
+        x = stage->apply(x);
+    }
+    return x;
+}
+```
