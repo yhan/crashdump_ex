@@ -1,0 +1,8 @@
+build/
+out/
+dumps/
+**/bin/
+**/obj/
+*.dmp
+.vs/
+.idea/

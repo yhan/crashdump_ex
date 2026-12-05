@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Removes the LocalDumps setting for Telemetry.Host.exe.
+
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps\Telemetry.Host.exe]

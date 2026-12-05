@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Windows Error Reporting "LocalDumps": write a FULL dump whenever
+; Telemetry.Host.exe crashes, without any debugger or script.
+; Import with: double-click (accept UAC), or from an elevated prompt:
+;     reg import scripts\wer-localdumps-enable.reg
+;
+; DumpType: 0 = custom, 1 = mini, 2 = full
+; DumpCount: keep at most this many dumps (oldest are deleted)
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps\Telemetry.Host.exe]
+"DumpFolder"="C:\\Users\\hanyi\\repo\\crashdump_ex\\dumps\\wer"
+"DumpType"=dword:00000002
+"DumpCount"=dword:00000014
